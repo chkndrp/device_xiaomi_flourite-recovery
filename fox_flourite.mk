@@ -27,6 +27,9 @@ OF_USE_GREEN_LED := 0
 # Splash change does not work reliably on this device
 OF_NO_SPLASH_CHANGE := 1
 
+# Haptic durations
+OF_VIBRATION_DEFAULTS := 3,3,500
+
 # Security (Disables MTP & ADB during password prompt)
 OF_ADVANCED_SECURITY := 1
 
