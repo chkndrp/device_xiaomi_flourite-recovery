@@ -18,7 +18,6 @@ on property:vendor.sys.listeners.registered=true && property:ro.crypto.state=enc
 
 # Runs during post-fs-data
 on property:sys.boot_completed=1
-    start vendor.keymint-strongbox
     start vendor.secure_element
     start vendor.weaver
 
@@ -28,7 +27,6 @@ on property:twrp.all.users.decrypted=true
     stop vendor.secure_element
     stop se_omapi
     stop vendor.weaver
-    stop vendor.keymint-strongbox
     stop vendor.keymint-qti
     stop vendor.qseecomd
     stop vendor.ssgtzd
